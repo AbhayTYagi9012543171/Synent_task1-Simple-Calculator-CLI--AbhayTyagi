@@ -1,4 +1,4 @@
-# Enhanced Simple Calculator
+#  Simple Calculator
 
 def add(a, b):
     return a + b
